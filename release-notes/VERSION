@@ -12,6 +12,8 @@ The parent pom for various FasterXML projects.
 - `org.codehaus.mojo:jdepend-maven-plugin` to 2.3.0 (from 2.2.1)
 - `version.plugin.animal-sniffer` to 1.29.2 (from 1.28)
 - `version.plugin.bundle` to 6.2.0 (from 5.1.9)
+- `version.plugin.failsafe` 3.7.0 (from 3.6.1)
+- `version.plugin.surefire` 3.7.0 (from 3.6.1)
 
 81 (07-Nov-2026)
 
