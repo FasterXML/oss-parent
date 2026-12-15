@@ -122,7 +122,7 @@
     <version.plugin.deploy>3.2.0</version.plugin.deploy>
     <version.plugin.enforcer>3.7.0</version.plugin.enforcer>
     <!-- 10-Oct-2025, tatu: Added in v73 -->
-    <version.plugin.failsafe>3.6.1</version.plugin.failsafe>
+    <version.plugin.failsafe>3.7.0</version.plugin.failsafe>
     <version.plugin.gpg>3.2.8</version.plugin.gpg>
 
     <version.plugin.install>3.2.0</version.plugin.install>
@@ -144,7 +144,7 @@
 
     <version.plugin.source>3.4.0</version.plugin.source>
 
-    <version.plugin.surefire>3.6.1</version.plugin.surefire>
+    <version.plugin.surefire>3.7.0</version.plugin.surefire>
 
     <version.plugin.wrapper>3.3.4</version.plugin.wrapper>
 
