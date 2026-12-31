@@ -142,7 +142,7 @@
     <version.plugin.shade>3.6.2</version.plugin.shade>
     <version.plugin.site>4.0.0-M16</version.plugin.site>
 
-    <version.plugin.source>3.4.0</version.plugin.source>
+    <version.plugin.source>3.5.0</version.plugin.source>
 
     <version.plugin.surefire>3.7.0</version.plugin.surefire>
 
